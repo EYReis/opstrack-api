@@ -9,10 +9,11 @@
 
 ## Como Testar
 <!-- Descreva os passos necessários para testar as alterações feitas. -->
-1. 
-2. 
+1.
+2.
+3.
 
 ## Checklist
-- [ ] Meu código segue os padrões do projeto
+- [ ] Meu código segue todos os padrões do projeto
 - [ ] Realizei testes locais das alterações
 - [ ] Atualizei a documentação necessária
